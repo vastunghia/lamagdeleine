@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Welcome to La Magdeleine · House guide</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root { --ink:#2b2a27; --quiet:#6b655c; --brown:#5a3a22; --green:#3d5a45; --line:#ddd5c8; --bg:#f6f4ef; --card:#fffdf9; }
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+body { margin: 0; font-family: 'Source Sans 3', system-ui, sans-serif; font-size: 18px; line-height: 1.55; background: var(--bg); color: var(--ink); }
+.bar { position: sticky; top: 0; z-index: 5; background: rgba(246,244,239,.95); backdrop-filter: blur(6px); border-bottom: 1px solid var(--line); }
+.bar div { max-width: 680px; margin: 0 auto; padding: 8px 18px; display: flex; justify-content: space-between; align-items: center; font-size: .95rem; }
+.bar a { color: var(--green); text-decoration: none; font-weight: 600; }
+main { max-width: 680px; margin: 0 auto; padding: 0 18px 56px; }
+.hero { margin: 0 -18px 18px; }
+.hero img { width: 100%; display: block; aspect-ratio: 1 / 1; object-fit: cover; max-height: 70vh; }
+h1 { font-size: 2rem; line-height: 1.15; color: var(--brown); margin: 0 0 2px; }
+.sub { color: var(--quiet); margin: 0 0 22px; font-size: 1.1rem; }
+h2 { font-size: 1.45rem; color: var(--brown); margin: 40px 0 10px; padding-bottom: 4px; border-bottom: 2px solid #e6dccb; scroll-margin-top: 56px; }
+h3 { font-size: 1.18rem; color: var(--green); margin: 26px 0 6px; scroll-margin-top: 56px; }
+h4 { font-size: 1rem; text-transform: uppercase; letter-spacing: .04em; margin: 20px 0 4px; }
+p { margin: 0 0 12px; }
+ul, ol { padding-left: 22px; margin: 0 0 14px; }
+li { margin-bottom: 7px; }
+a { color: var(--green); }
+.errata { background: #fff6e5; border: 1px solid #e8c98a; border-radius: 12px; padding: 16px 18px 8px; margin: 0 0 22px; }
+.errata h2 { border: 0; margin: 0 0 4px; padding: 0; font-size: 1.2rem; color: #7a4b00; }
+.errata .meta { font-size: .92rem; color: #7a6a52; }
+.errata ol { padding-left: 20px; }
+details.toc { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 10px 16px; margin: 0 0 8px; }
+details.toc summary { font-weight: 700; cursor: pointer; color: var(--brown); }
+details.toc ol { margin: 10px 0 4px; padding-left: 22px; }
+details.toc li { margin-bottom: 4px; }
+details.toc a { text-decoration: none; }
+.tw { overflow-x: auto; margin: 6px 0 16px; }
+table { border-collapse: collapse; width: 100%; font-size: .95rem; line-height: 1.4; background: var(--card); }
+th { text-align: left; background: #efe8dc; padding: 8px 10px; }
+td { padding: 8px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+.schema { margin: 8px 0 18px; }
+.schema .scroll { overflow-x: auto; background: var(--card); border: 1px solid var(--line); border-radius: 12px; }
+.schema svg { display: block; width: 100%; min-width: 620px; height: auto; aspect-ratio: 760 / 600; }
+.schema figcaption { font-size: .85rem; color: var(--quiet); margin-top: 4px; }
+footer { margin-top: 44px; padding-top: 14px; border-top: 1px solid var(--line); font-size: .88rem; color: var(--quiet); }
+</style>
+</head>
+<body id="top">
+<nav class="bar"><div><a href="#top">Back to top ↑</a><a href="../" hreflang="it">Italiano</a></div></nav>
+<main>
+<figure class="hero"><img src="../img/casa.jpg" alt="The house in winter, seen from the road" width="1000" height="1000"></figure>
+<h1>Welcome to La Magdeleine</h1>
+<p class="sub">House guide</p>
+<section class="errata" aria-labelledby="errata"><h2 id="errata">Corrections</h2><p class="meta">Corrections to the printed booklet you will find in the house (version 1.0, November 2026). Please follow these instructions, already included in the guide below.</p><ol><li><strong>If the power goes off, first check the fuse box</strong> in the living room, right next to the door to the stairs leading down to the tavern room. If the main switch is down (the safety switch has tripped), push it back up. Only if the fuse box is fine, check the electricity meter in the garage.</li><li><strong>To restart the boiler, press the power icon (⏻) twice</strong> on the touch display, without holding it: the first press switches the boiler off, the second switches it back on. This applies after a power cut and whenever the boiler is locked out.</li><li><strong>The heater in the tavern room does not use a presence sensor</strong>: it switches on and off by itself on a timed schedule, and stays off at mealtimes. Please still leave it switched on at its own switch, don't cover it and don't move it.</li></ol></section>
+<details class="toc"><summary>Contents</summary><ol><li><a href="#welcome">Welcome</a></li><li><a href="#safety-first">Safety first</a></li><li><a href="#house-rules">House rules</a></li><li><a href="#on-arrival">On arrival</a></li><li><a href="#heating-water-and-electricity">Heating, water and electricity</a></li><li><a href="#the-house-at-a-glance">The house at a glance</a></li><li><a href="#room-by-room">Room by room</a></li><li><a href="#waste-and-recycling">Waste and recycling</a></li><li><a href="#equipment-and-games">Equipment and games</a></li><li><a href="#around-the-village-shops-and-services">Around the village: shops and services</a></li><li><a href="#winter-snow-skiing-and-more">Winter: snow, skiing and more</a></li><li><a href="#emergencies-and-contacts">Emergencies and contacts</a></li><li><a href="#before-you-leave">Before you leave</a></li></ol></details>
+<h2 id="welcome">Welcome</h2>
+<p>Welcome to our mountain home! We are delighted to have you here and we hope you will feel at home.</p>
+<p>In these pages you will find a few rules we kindly ask you to follow, instructions on how the house works and some tips on what to do in the area. The most important things come first: please read at least the first two sections as soon as you arrive.</p>
+<p>This is the online version of the guide, handy to read on your phone. You will also find the printed booklet in the house.</p>
+<p>If you have any questions, don't hesitate to message or call us (our numbers are in the printed booklet in the house, in the Emergencies and contacts section).</p>
+<h2 id="safety-first">Safety first</h2>
+<p><strong>Small children should never go alone into the garage, the boiler room or the cavity space.</strong> These rooms, on the lower ground floor, contain tools and potentially dangerous objects: shovels, pickaxes, valves that can release boiling water.</p>
+<ul>
+<li><strong>The boiler room and the cavity space</strong> can be locked. You will find the keys in the locks: leave them there or put them wherever you prefer, out of children's reach.</li>
+<li>
+<p><strong>The door between the tavern room and the garage</strong> cannot be locked: please keep this in mind for your children's safety.</p>
+</li>
+<li>
+<p><strong>The fireplace in the tavern room</strong> does not have its glass door yet, so we do not consider it safe: we kindly ask you not to light it.</p>
+</li>
+<li><strong>The electric heater in the tavern room switches on and off by itself</strong>, even when nobody is watching it. For this reason please do not move it and, above all, do not cover it or put anything on it.</li>
+</ul>
+<p><strong>Fire safety.</strong> In the house you will find:</p>
+<ul>
+<li>two <strong>fire extinguishers</strong>: one in the wardrobe of the main bedroom, one in the tavern room;</li>
+<li>
+<p>two <strong>fire blankets</strong>, next to the extinguishers;</p>
+</li>
+<li>
+<p>a <strong>smoke detector</strong> in the garage and a <strong>carbon monoxide detector</strong> in the living room.</p>
+</li>
+</ul>
+<p>In an emergency call <strong>112</strong>. Only after calling 112, consider also calling Cherki: he lives in La Magdeleine, helps us with everything and is also a volunteer firefighter. You will find his number in the printed booklet in the house, in the “Emergencies and contacts” section.</p>
+<h2 id="house-rules">House rules</h2>
+<p>Just a few things that help us keep the house welcoming for everyone.</p>
+<ul>
+<li><strong>The kitchen worktop is made of wood and is very delicate.</strong> Please never put hot pans on it, nor dirty or greasy objects: they would leave permanent stains. Use the trivets and chopping boards provided, and clean it only with a sponge dampened with water, without detergents.</li>
+<li>
+<p><strong>Shoes:</strong> if possible, please leave them at the entrance, to help us keep the house clean. Entering from the living room you will find a brown mat designed to absorb water; if needed, you can leave your shoes to dry under the radiator next to the sofa. There are plenty of slippers available, feel free to use them. Skis and ski boots can instead be stored by entering through the garage, which also makes it easier to load the car.</p>
+</li>
+<li>
+<p><strong>Smoking:</strong> please do not smoke in the house.</p>
+</li>
+<li>
+<p><strong>Waste:</strong> please sort your waste for recycling (see the dedicated section).</p>
+</li>
+<li>
+<p><strong>Devices plugged into the mains:</strong> around the house you will find several devices that are always powered: routers, temperature sensors, small boxes whose purpose may not be obvious. Please never unplug them, not even for a moment: they are needed for the house to work properly, especially the heating.</p>
+</li>
+</ul>
+<h2 id="on-arrival">On arrival</h2>
+<p>Our home is the left half of the building. You can enter the house from the porch on the ground floor, reached (if there isn't too much snow) by climbing the small steps from the parking area in front and crossing the lawn; or through the garage, which faces the road.</p>
+<p><strong>Where to park.</strong> The garage cannot be used for the car: it houses the ping pong table and the pellet supply, and in any case it was designed for cars shorter than today's.</p>
+<p>So where to park?</p>
+<ol>
+<li><strong>On the parking area</strong> between the garage and the road: the most convenient option to keep the car close. Please just make sure you don't block the pavement.</li>
+<li><strong>In the municipal underground car park</strong>, free of charge, next to the Hotel Ristorante Tantanè, a three-minute walk away. It has lots of charging points for electric cars and is rarely full, except at peak times on holiday weekends.</li>
+<li><strong>In the open-air car parks</strong> towards the Lo Sport bar.</li>
+</ol>
+<p><strong>Snow:</strong> there is a snow shovel in the garage, and you should also find some salt there: be careful, it makes a real mess if carried into the house.</p>
+<h3>WiFi</h3>
+<p>The signal is excellent throughout the house, thanks to three routers, one per floor. The connection is fibre, almost 1,000 Mb/s.</p>
+<ul>
+<li><strong>Network:</strong> GSFA_LaMagdeleine</li>
+<li><strong>Password:</strong> you will find it in the printed booklet in the house, in the WiFi section</li>
+</ul>
+<p>The booklet also has a QR code to connect without typing anything.</p>
+<h2 id="heating-water-and-electricity">Heating, water and electricity</h2>
+<h3>Heating</h3>
+<p><strong>The heating is fully automatic: normally you don't need to do anything.</strong> The house is heated by a pellet boiler, in the boiler room inside the garage, which supplies both the 8 radiators and the hot water tank.</p>
+<p><strong>The pellets.</strong> In the garage there is a 430 kg silo that holds the supply (the big aluminium cube covered by a white sheet). Several times a day the boiler sucks pellets from the silo by itself: if you are on the lower ground floor you may hear a sudden, loud noise for a few seconds, like a big vacuum cleaner. This is completely normal.</p>
+<p>If the silo ever ran empty (it shouldn't happen), the boiler would stop. In that case, just empty a few bags of pellets into the silo (you will find them in the garage) and restart the boiler as you would after a power cut.</p>
+<p><strong>How it is controlled.</strong> Each room has its own temperature, programmed hour by hour: a little cooler at night, warmer during the day, with an extra boost in the bathroom in the morning and evening.</p>
+<p><strong>If you want it a bit warmer (or cooler).</strong> You can change the temperature manually: the manual setting lasts three hours, then the default programme resumes.</p>
+<ul>
+<li><strong>Thermostat in the living room.</strong> The top shows the desired temperature in the living room, the bottom the current one. Each tap on + or − raises or lowers it by 0.5 °C, for 3 hours. Please note: it only controls the living room, not the rest of the house.</li>
+<li><strong>Valves on all radiators.</strong> The display shows the current room temperature (black digits on a white background). Turn the valve <em>gently</em> clockwise to raise the temperature, anticlockwise to lower it: the display shows the new desired temperature (white digits on a black background). When you let go, the valve returns to its original position. This change also lasts 3 hours, then the programme resumes.</li>
+</ul>
+<p><strong>One important exception: please never touch the radiator valve in the first-floor landing.</strong> It is a bit faulty and might come off. If the landing feels cold, message us and we will adjust it remotely.</p>
+<p>If the temperature programme doesn't suit you, just let us know: we can change it remotely, no problem at all.</p>
+<p>In three rooms there are small temperature and humidity sensors (one is on the bedside table in the main bedroom). Please do not move them.</p>
+<h3>Water</h3>
+<p><strong>Hot water may take a while to arrive.</strong> If nobody has used it for a few hours, the pipes cool down and it takes a little while for hot water to reach the tap. Don't give up: let it run for at least two minutes before concluding there is none.</p>
+<p><strong>Tap water.</strong> We drink it regularly. In full transparency: a few times, especially in late summer, the municipality has issued a temporary order banning its consumption because of bacterial contamination above the limits, which shows that the water supply is carefully monitored. We receive all of the municipality's notices on our phones, so we will let you know about any orders or other important updates. You can also find them on the municipality's website (comune.la-magdeleine.ao.it).</p>
+<h3>The heater in the tavern room</h3>
+<p>The tavern room is the coldest room in the house and its radiator alone struggles to heat it. That is why there is an electric heater that switches on and off by itself, on a timed schedule. At mealtimes it stays off, because together with the induction hob it would trip the electricity meter. Please leave it switched on at its own switch, don't put anything on it and don't move it.</p>
+<p>There are no cameras in the house, nor outside.</p>
+<h3>Electricity</h3>
+<p><strong>The induction hob draws a lot of power.</strong> While cooking, avoid using other appliances at the same time, especially the dishwasher and hairdryer, and check that the electric heater in the tavern room is off.</p>
+<p><strong>If the power goes off:</strong></p>
+<ol>
+<li><strong>Fuse box.</strong> First of all, check the fuse box in the living room, right next to the door to the stairs leading down to the tavern room. If the main switch is down (the safety switch has tripped), push it back up.</li>
+<li><strong>Electricity meter.</strong> If the fuse box is fine, go to the garage and check the electricity meter, on the longest wall near the corner with the tavern room. If it has tripped because of overload, push the switch back up.</li>
+<li><strong>Boiler.</strong> After every power cut, whatever the reason, the boiler locks out. Go into the boiler room and press the power icon (⏻) on the touch display <strong>twice</strong>: the first press switches the boiler off, the second switches it back on. Do the same whenever the boiler is locked out, for any other reason too.</li>
+</ol>
+<h2 id="the-house-at-a-glance">The house at a glance</h2>
+<p>The house is on three floors. You can enter from the porch on the ground floor, or from the garage on the lower ground floor, on the road side.</p>
+<figure class="schema"><div class="scroll"><svg viewBox="0 50 760 600" width="760" height="600" role="img" aria-label="Layout of the three floors of the house, not to scale" font-family="'Source Sans 3', sans-serif"><defs><marker id="ar-en" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#8a8378"/></marker></defs><text x="100" y="64" text-anchor="start" font-size="15" font-weight="700" fill="#2b2a27">First floor</text><rect x="100" y="74" width="600" height="130" rx="12" fill="none" stroke="#8a8378" stroke-dasharray="4 4"/><rect x="110" y="84" width="70" height="110" rx="6" fill="#efe8dc" stroke="#8a8378" stroke-width="1.25"/><text x="145" y="143" text-anchor="middle" font-size="13" font-weight="700" fill="#2b2a27">Balcony</text><rect x="190" y="84" width="200" height="72" rx="6" fill="none" stroke="#8a8378" stroke-width="1.25"/><text x="290" y="116" text-anchor="middle" font-size="15" font-weight="700" fill="#2b2a27">Main</text><text x="290" y="135" text-anchor="middle" font-size="13" fill="#6b655c">bedroom</text><path d="M190 162H400V84H510V194H190Z" fill="#efe8dc" stroke="#8a8378" stroke-width="1.25"/><text x="455" y="128" text-anchor="middle" font-size="15" font-weight="700" fill="#2b2a27">Landing</text><text x="290" y="182" text-anchor="middle" font-size="13" fill="#6b655c">stairs</text><rect x="520" y="84" width="170" height="62" rx="6" fill="none" stroke="#8a8378" stroke-width="1.25"/><text x="605" y="119" text-anchor="middle" font-size="15" font-weight="700" fill="#2b2a27">Children&#x27;s room</text><rect x="520" y="152" width="170" height="42" rx="6" fill="none" stroke="#8a8378" stroke-width="1.25"/><text x="605" y="177" text-anchor="middle" font-size="15" font-weight="700" fill="#2b2a27">Bathroom</text><rect x="180" y="108" width="10" height="24" rx="2" fill="#e0a23a" stroke="#e0a23a" stroke-width="1.25"/><rect x="390" y="108" width="10" height="24" rx="2" fill="#e0a23a" stroke="#e0a23a" stroke-width="1.25"/><rect x="510" y="103" width="10" height="24" rx="2" fill="#e0a23a" stroke="#e0a23a" stroke-width="1.25"/><rect x="510" y="161" width="10" height="24" rx="2" fill="#e0a23a" stroke="#e0a23a" stroke-width="1.25"/><text x="100" y="234" text-anchor="start" font-size="15" font-weight="700" fill="#2b2a27">Ground floor</text><rect x="100" y="244" width="600" height="150" rx="12" fill="none" stroke="#8a8378" stroke-dasharray="4 4"/><rect x="190" y="254" width="500" height="28" rx="6" fill="#efe8dc" stroke="#8a8378" stroke-width="1.25"/><text x="440" y="273" text-anchor="middle" font-size="13" fill="#6b655c">Path and garden</text><rect x="110" y="254" width="70" height="130" rx="6" fill="#efe8dc" stroke="#8a8378" stroke-width="1.25"/><text x="145" y="358" text-anchor="middle" font-size="13" font-weight="700" fill="#2b2a27">Porch</text><rect x="190" y="290" width="500" height="94" rx="6" fill="none" stroke="#8a8378" stroke-width="1.25"/><text x="275" y="324" text-anchor="middle" font-size="15" font-weight="700" fill="#2b2a27">Living room</text><text x="625" y="369" text-anchor="middle" font-size="15" font-weight="700" fill="#2b2a27">Kitchen</text><rect x="198" y="352" width="214" height="26" rx="6" fill="#efe8dc" stroke="#8a8378" stroke-width="1.25"/><text x="305" y="370" text-anchor="middle" font-size="13" fill="#6b655c">Stairs to the first floor</text><rect x="432" y="334" width="48" height="44" rx="6" fill="#efe8dc" stroke="#8a8378" stroke-width="1.25"/><text x="456" y="361" text-anchor="middle" font-size="13" fill="#6b655c">down</text><rect x="180" y="306" width="10" height="26" rx="2" fill="#e0a23a" stroke="#e0a23a" stroke-width="1.25"/><line x1="76" y1="319" x2="108" y2="319" stroke="#8a8378" stroke-width="1.5" marker-end="url(#ar-en)"/><text x="100" y="424" text-anchor="start" font-size="15" font-weight="700" fill="#2b2a27">Lower ground floor</text><rect x="100" y="434" width="600" height="180" rx="12" fill="none" stroke="#8a8378" stroke-dasharray="4 4"/><rect x="110" y="508" width="80" height="96" rx="6" fill="#efe8dc" stroke="#8a8378" stroke-width="1.25" stroke-dasharray="3 3"/><text x="150" y="538" text-anchor="middle" font-size="14" font-weight="700" fill="#2b2a27">Courtyard</text><text x="150" y="590" text-anchor="middle" font-size="12" fill="#6b655c">road side</text><rect x="200" y="444" width="90" height="36" rx="6" fill="#c4553b" fill-opacity="0.14" stroke="#c4553b" stroke-width="1.25"/><text x="245" y="467" text-anchor="middle" font-size="14" font-weight="700" fill="#2b2a27">Boiler</text><rect x="300" y="444" width="390" height="30" rx="6" fill="#c4553b" fill-opacity="0.14" stroke="#c4553b" stroke-width="1.25"/><text x="520" y="464" text-anchor="middle" font-size="13" fill="#2b2a27">Cavity space</text><rect x="200" y="488" width="245" height="116" rx="6" fill="#c4553b" fill-opacity="0.14" stroke="#c4553b" stroke-width="1.25"/><text x="322" y="548" text-anchor="middle" font-size="15" font-weight="700" fill="#2b2a27">Garage</text><text x="322" y="567" text-anchor="middle" font-size="13" fill="#6b655c">ping pong, pellets, sledge</text><rect x="460" y="482" width="230" height="122" rx="6" fill="none" stroke="#8a8378" stroke-width="1.25"/><text x="600" y="538" text-anchor="middle" font-size="15" font-weight="700" fill="#2b2a27">Tavern room</text><text x="600" y="557" text-anchor="middle" font-size="13" fill="#6b655c">fireplace</text><rect x="468" y="556" width="48" height="40" rx="6" fill="#efe8dc" stroke="#8a8378" stroke-width="1.25"/><text x="492" y="581" text-anchor="middle" font-size="13" fill="#6b655c">up</text><rect x="233" y="480" width="24" height="8" rx="2" fill="#e0a23a" stroke="#e0a23a" stroke-width="1.25"/><rect x="390" y="474" width="24" height="14" rx="2" fill="#e0a23a" stroke="#e0a23a" stroke-width="1.25"/><rect x="445" y="530" width="15" height="28" rx="2" fill="#e0a23a" stroke="#e0a23a" stroke-width="1.25"/><rect x="190" y="542" width="10" height="28" rx="2" fill="#e0a23a" stroke="#e0a23a" stroke-width="1.25"/><line x1="76" y1="556" x2="108" y2="556" stroke="#8a8378" stroke-width="1.5" marker-end="url(#ar-en)"/><rect x="100" y="630" width="14" height="14" rx="6" fill="#c4553b" fill-opacity="0.14" stroke="#c4553b" stroke-width="1.25"/><text x="122" y="642" text-anchor="start" font-size="13" fill="#2b2a27">Small children never alone</text><rect x="350" y="630" width="14" height="14" rx="2" fill="#e0a23a" stroke="#e0a23a" stroke-width="1.25"/><text x="372" y="642" text-anchor="start" font-size="13" fill="#2b2a27">Doors</text><text x="460" y="642" text-anchor="start" font-size="13" fill="#2b2a27">→ entrance from outside</text></svg></div><figcaption>Not to scale · on a phone, swipe sideways to see all of it.</figcaption></figure>
+<h2 id="room-by-room">Room by room</h2>
+<h3>Ground floor</h3>
+<h4>Living room</h4>
+<ul>
+<li><strong>Sofa bed:</strong> it opens by removing the cushions from the section without the chaise longue.</li>
+<li>
+<p><strong>Brochures:</strong> on the shelf of the cabinet under the stairs there is a large plate full of brochures about activities in the area, mostly for summer. If you find new ones, add them: the collection grows thanks to you too!</p>
+</li>
+<li>
+<p><strong>Low cupboard under the stairs:</strong> it holds the cleaning essentials such as vacuum cleaner, iron, cloths, basins and detergents. More detergents and cloths are in the first drawer under the kitchen sink.</p>
+</li>
+</ul>
+<h4>Kitchen</h4>
+<ul>
+<li><strong>Wooden worktop:</strong> no hot pans, dirty or greasy objects; trivets and chopping boards are provided. Clean it only with a damp sponge, without detergents.</li>
+<li>
+<p><strong>Cooker hood:</strong> induction cooking produces a lot of steam, so please switch on the hood when you cook. The controls are hidden: open the front panel of the hood, and on the right you will find four buttons (light, extraction on/off, two to adjust the power).</p>
+</li>
+<li>
+<p><strong>Under-cabinet lights:</strong> switch them on and off with the wireless remote fixed to the wall on the right.</p>
+</li>
+<li>
+<p><strong>Nespresso coffee machine:</strong> it occasionally leaks a little water, which is why it sits on a tray. Please leave it there, it protects the wood.</p>
+</li>
+<li>
+<p><strong>Pantry:</strong> if it helps, for example if you arrive late and can't get to a shop straight away, feel free to use the basic food in the pantry.</p>
+</li>
+<li><strong>Broom:</strong> it is behind the curtain of the window near the kitchen.</li>
+</ul>
+<h3>First floor</h3>
+<h4>Main bedroom</h4>
+<ul>
+<li>You will find the bed made with a quilted bedspread. In the drawers under the bed there are duvets of different weights to add as you like.</li>
+<li>
+<p>Built-in wardrobe: on the left there are some free shelves for your things, on the right hanging space.</p>
+</li>
+<li>
+<p>For a darker room in the morning, draw the green curtain over the French window. On the door to the landing there is also a roller blind that covers the glass.</p>
+</li>
+<li>
+<p>In one corner there is a small table that is comfortable for working. On it you will find one of the WiFi routers, with a network cable if you prefer a wired connection. The fibre reaches almost 1,000 Mb/s, both download and upload.</p>
+</li>
+<li>
+<p>Next to each bedside table there are chargers already plugged in, with USB-A and USB-C ports.</p>
+</li>
+</ul>
+<h4>Children's room</h4>
+<ul>
+<li>You will find both beds made with duvets; there are more under the beds.</li>
+<li>
+<p>To darken the room there is a red blind in the built-in wardrobe, to put up in the evening and take down in the morning.</p>
+</li>
+<li>
+<p>The wardrobe has free shelves. On the top shelf, in a purple bag, there is a Christmas tree to assemble with baubles and decorations: if you are here over the holidays, it is yours to use!</p>
+</li>
+<li>The mosquito net on the ceiling is just a precaution: we put it up a year ago after seeing a couple of wasps, but since then we have sealed the holes and none have appeared again.</li>
+</ul>
+<h4>Bathroom</h4>
+<p>The bathroom is on the first floor; you will find the towels on the shelves of the bedroom furniture.</p>
+<h3>Lower ground floor</h3>
+<h4>Tavern room</h4>
+<ul>
+<li>It is the coldest room in the house: to heat it there is a heater that switches on by itself (see Heating).</li>
+<li>
+<p>Along the walls and in the cupboard you will find toys for children (see Equipment and games).</p>
+</li>
+<li>
+<p>The fireplace must not be used for now (see Safety).</p>
+</li>
+<li>
+<p><strong>TV and Apple TV:</strong> the TV is connected to an Apple TV, which you can use to watch Netflix and other streaming services by signing in with your own accounts. Please sign out of your accounts before you leave.</p>
+</li>
+<li>
+<p><strong>Bose sound system:</strong> the TV sound comes out of the Bose speakers; the volume is adjusted with the Bose remote. To play music from your phone, you can use AirPlay to the Apple TV, with the TV switched on (the code appears on screen).</p>
+</li>
+</ul>
+<h4>Garage</h4>
+<ul>
+<li>The washing machine is in the garage, with the detergents on top. You will also find a folding drying rack and a large white basin for the laundry.</li>
+<li>The iron is in the cupboard under the stairs in the living room.</li>
+</ul>
+<h2 id="waste-and-recycling">Waste and recycling</h2>
+<p>Under the kitchen sink you will find five bins: <strong>general waste, organic, glass, paper, plastic and metal</strong>. <strong>Cardboard</strong> is kept separately. In the same cupboard, together with the sponges, there are bags for recycling, including compostable ones for organic waste.</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Bin</th>
+<th>Yes</th>
+<th>No</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Organic</td>
+<td>Food scraps, coffee grounds, shells, dirty napkins</td>
+<td>Only in compostable or paper bags</td>
+</tr>
+<tr>
+<td>Plastic and metal</td>
+<td>Plastic packaging, cans, tins, lids</td>
+<td>Tetra Pak, rubber, batteries</td>
+</tr>
+<tr>
+<td>Glass</td>
+<td>Bottles and jars, emptied</td>
+<td>Ceramics, mirrors, light bulbs, Pyrex</td>
+</tr>
+<tr>
+<td>Paper</td>
+<td>Paper and newspapers, folded</td>
+<td>Baking paper, receipts, laminated paper</td>
+</tr>
+<tr>
+<td>General waste</td>
+<td>Everything that cannot be recycled</td>
+<td>—</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Where to take it.</strong> The collection point is a few minutes' walk away, between the Hotel Tantanè and the covered car park: a small iron gate leads to a little room with the bins. The bins open by holding a <strong>magnetic card</strong> to the reader; you will find the card in the rightmost drawer of the cabinet under the stairs. Please put it back there after use.</p>
+<ul>
+<li>Glass, paper, cardboard and plastic go in <strong>loose</strong>, without a bag.</li>
+<li>For general waste use <strong>small or medium bags</strong>: the bin opening is narrow and overfull bags won't fit.</li>
+</ul>
+<p>If in doubt, see the recycling guide by Quendoz (quendoz.it), the company that manages waste collection (in Italian).</p>
+<h2 id="equipment-and-games">Equipment and games</h2>
+<p>Feel free to use them!</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>What</th>
+<th>Where</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Ski helmets (also fine for the snow park)</td>
+<td>Tavern room</td>
+</tr>
+<tr>
+<td>A pair of snowshoes</td>
+<td>Tavern room</td>
+</tr>
+<tr>
+<td>Sledge</td>
+<td>Garage</td>
+</tr>
+<tr>
+<td>Ping pong table</td>
+<td>Garage</td>
+</tr>
+<tr>
+<td>Ping pong bats and balls</td>
+<td>Plastic cabinet in the garage, right of the boiler room door</td>
+</tr>
+<tr>
+<td>Christmas tree with decorations</td>
+<td>Children's room, top shelf of the wardrobe</td>
+</tr>
+<tr>
+<td>Brochures about local activities</td>
+<td>Living room, plate on the cabinet under the stairs</td>
+</tr>
+<tr>
+<td>Board games</td>
+<td>Living room, under the stairs</td>
+</tr>
+<tr>
+<td>Portable JBL Bluetooth speaker</td>
+<td>Living room, on the shelf of the cabinet under the stairs (it is small and grey)</td>
+</tr>
+<tr>
+<td>Cat litter box</td>
+<td>Boiler room, in the garage: then put it wherever you like (we keep it in the living room, near the entrance)</td>
+</tr>
+<tr>
+<td>Cat water fountain</td>
+<td>Living room, in the cupboard next to the dining table</td>
+</tr>
+</tbody>
+</table></div>
+<p>In the tavern room, along the walls and in the cupboard, there are lots of toys for children; our children are happy to lend them to young guests during their stay in our home, and ask only that they are used and put away with care.</p>
+<h2 id="around-the-village-shops-and-services">Around the village: shops and services</h2>
+<p>Opening hours and closing days change with the season: check the signs outside the shops.</p>
+<h3>In the village, on foot</h3>
+<ul>
+<li><strong>Lo Bazar De Maren grocery</strong> — going down beside the church, a couple of minutes away. Small but well stocked: food, household items and a good selection of local cheeses and cured meats. The fresh bread is excellent, in several varieties (including with dried fruit or figs). In high season it is best to order it the day before, in person at the shop.</li>
+<li>
+<p><strong>Bar Ristorante Tantanè</strong> — next to the Bazar: bar, newspapers, restaurant for lunch and dinner.</p>
+</li>
+<li>
+<p><strong>Town hall and library</strong> — going up towards the sports area, a few steps from the house.</p>
+</li>
+<li><strong>Bar Lo Sport</strong> — next to the snow park; in high season also a self-service with typical mountain dishes and sandwiches.</li>
+</ul>
+<h3>Antey (10–15 minutes by car)</h3>
+<ul>
+<li>At the junction for the road up: a small but well-stocked <strong>supermarket</strong>, a <strong>hardware shop</strong>, a <strong>local produce</strong> shop with homemade cakes, a butcher.</li>
+<li>Further along the valley: <strong>pharmacy</strong>, honey shop, <strong>ice-cream parlour</strong> and a larger <strong>supermarket</strong>.</li>
+</ul>
+<h3>Torgnon</h3>
+<ul>
+<li><strong>A&amp;O supermarket</strong> (Chatrian hamlet): in our experience the best stocked in the area, with excellent fruit and vegetables. Handy if you go to Torgnon to ski or walk.</li>
+</ul>
+<h3>Getting around without a car</h3>
+<p>There is usually an on-demand shuttle service, the <strong>taxi-bus</strong>, which for a few euros (€1–3) takes you to Antey, Chamois and Châtillon. Similar services connect Torgnon to Antey. Timetables and booking change from season to season: you will find them on the municipality's website (comune.la-magdeleine.ao.it), which is also useful for events and village news.</p>
+<h2 id="winter-snow-skiing-and-more">Winter: snow, skiing and more</h2>
+<h3>La Magdeleine snow park</h3>
+<p>A few minutes' walk from the house, going up towards the sports area. There are no ski slopes, but runs for sliding on rings and other gear provided on site, with a moving carpet to go back up. Helmets are compulsory: you can use the ones in the tavern room or rent one there. On public holidays it can be crowded in the middle of the day.</p>
+<h3>Skiing in the Matterhorn ski area</h3>
+<p>The ski area includes Torgnon, Chamois, Valtournenche, Breuil-Cervinia and Zermatt. Ski passes can be bought online at cervinia.it, choosing the lifts you want, and collected at the ticket office or at the self-service machines (there is one in Torgnon too).</p>
+<p><strong>Torgnon and Chamois</strong> are the quietest resorts and the best suited to families.</p>
+<ul>
+<li><strong>Torgnon</strong> — by car via Antey. From the village a gondola takes you up to Chantorné (1,868 m) in a few minutes: about 25 km of slopes, mostly wide and easy, with a few black runs for those looking for a challenge. At Chantorné there is also the Winter Park, a large play area for families: ski school area, moving carpets, runs for sledges and snow tubes, and a baby area with inflatables, trampolines, a carousel and swings, suitable from 12 months with an adult. There are also easy trails, snowshoe routes and cross-country ski tracks.</li>
+<li><strong>Valtournenche, Breuil-Cervinia and Zermatt</strong> — for skiers of all levels, including experts. The three resorts are connected on skis: about 53 km of slopes in Valtournenche, which become about 200 with Cervinia and Zermatt, with views of the Matterhorn from both sides. The nearest access point is Valtournenche; the high altitude means snow lasts longer.
+        - Cross-country skiing: Champlève plateau, three loops totalling over 7 km.
+        - For children under 8: a small snow park at the top of the Valtournenche–Salette gondola (about 2,200 m), with moving carpet, inflatables and a sledge run; low cost, open during the gondola's hours.</li>
+</ul>
+<h2 id="emergencies-and-contacts">Emergencies and contacts</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Who</th>
+<th>When</th>
+<th>Contact</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Single emergency number</td>
+<td>Medical emergencies, fire, rescue</td>
+<td>112</td>
+</tr>
+<tr>
+<td>Sergio</td>
+<td>Any question or problem in the house</td>
+<td>in the printed booklet</td>
+</tr>
+<tr>
+<td>Giulia</td>
+<td>Any question or problem in the house</td>
+<td>in the printed booklet</td>
+</tr>
+<tr>
+<td>Cherki (pronounced "SHAR-kee")</td>
+<td>Real emergencies that need someone on site</td>
+<td>in the printed booklet</td>
+</tr>
+<tr>
+<td>La Magdeleine town hall</td>
+<td>Local information</td>
+<td>+39 0166 548274</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="before-you-leave">Before you leave</h2>
+<p>Please leave the house as much as possible as you found it, taking particular care not to leave anything perishable behind.</p>
+<p>Thank you for taking care of our home!</p>
+<p>Warm wishes for a lovely holiday from Giulia, Sergio and family!</p>
+<footer>Last updated: 30 November 2026. The printed booklet in the house is version 1.0: important differences are listed in the corrections at the top of this page.</footer>
+</main>
+</body>
+</html>

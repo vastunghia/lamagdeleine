@@ -1,57 +1,424 @@
 <!DOCTYPE html>
 <html lang="it">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="robots" content="noindex, nofollow">
-  <title>Benvenuti a La Magdeleine</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;700&display=swap" rel="stylesheet">
-  <style>
-    body { margin: 0; font-family: 'Source Sans 3', sans-serif; background: #f6f4ef; color: #2b2a27; line-height: 1.5; }
-    main { max-width: 640px; margin: 0 auto; padding: 28px 20px 48px; }
-    h1 { font-size: 1.7rem; color: #5a3a22; margin: 0 0 4px; }
-    .sub { color: #6b655c; margin: 0 0 24px; }
-    .errata { background: #fff6e5; border: 1px solid #e8c98a; border-radius: 10px; padding: 16px 18px; margin: 0 0 22px; }
-    .errata h2 { font-size: 1.15rem; color: #7a4b00; margin: 0 0 4px; }
-    .errata .meta { font-size: 0.9rem; color: #7a6a52; margin: 0 0 12px; }
-    .errata ol { padding-left: 20px; margin: 0; }
-    .errata li { margin-bottom: 8px; }
-    .lang { font-size: 0.9rem; margin: 0 0 18px; }
-    .lang a { color: #3d5a45; }
-    .note { color: #6b655c; font-size: 0.95rem; }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Benvenuti a La Magdeleine · Guida della casa</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root { --ink:#2b2a27; --quiet:#6b655c; --brown:#5a3a22; --green:#3d5a45; --line:#ddd5c8; --bg:#f6f4ef; --card:#fffdf9; }
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+body { margin: 0; font-family: 'Source Sans 3', system-ui, sans-serif; font-size: 18px; line-height: 1.55; background: var(--bg); color: var(--ink); }
+.bar { position: sticky; top: 0; z-index: 5; background: rgba(246,244,239,.95); backdrop-filter: blur(6px); border-bottom: 1px solid var(--line); }
+.bar div { max-width: 680px; margin: 0 auto; padding: 8px 18px; display: flex; justify-content: space-between; align-items: center; font-size: .95rem; }
+.bar a { color: var(--green); text-decoration: none; font-weight: 600; }
+main { max-width: 680px; margin: 0 auto; padding: 0 18px 56px; }
+.hero { margin: 0 -18px 18px; }
+.hero img { width: 100%; display: block; aspect-ratio: 1 / 1; object-fit: cover; max-height: 70vh; }
+h1 { font-size: 2rem; line-height: 1.15; color: var(--brown); margin: 0 0 2px; }
+.sub { color: var(--quiet); margin: 0 0 22px; font-size: 1.1rem; }
+h2 { font-size: 1.45rem; color: var(--brown); margin: 40px 0 10px; padding-bottom: 4px; border-bottom: 2px solid #e6dccb; scroll-margin-top: 56px; }
+h3 { font-size: 1.18rem; color: var(--green); margin: 26px 0 6px; scroll-margin-top: 56px; }
+h4 { font-size: 1rem; text-transform: uppercase; letter-spacing: .04em; margin: 20px 0 4px; }
+p { margin: 0 0 12px; }
+ul, ol { padding-left: 22px; margin: 0 0 14px; }
+li { margin-bottom: 7px; }
+a { color: var(--green); }
+.errata { background: #fff6e5; border: 1px solid #e8c98a; border-radius: 12px; padding: 16px 18px 8px; margin: 0 0 22px; }
+.errata h2 { border: 0; margin: 0 0 4px; padding: 0; font-size: 1.2rem; color: #7a4b00; }
+.errata .meta { font-size: .92rem; color: #7a6a52; }
+.errata ol { padding-left: 20px; }
+details.toc { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 10px 16px; margin: 0 0 8px; }
+details.toc summary { font-weight: 700; cursor: pointer; color: var(--brown); }
+details.toc ol { margin: 10px 0 4px; padding-left: 22px; }
+details.toc li { margin-bottom: 4px; }
+details.toc a { text-decoration: none; }
+.tw { overflow-x: auto; margin: 6px 0 16px; }
+table { border-collapse: collapse; width: 100%; font-size: .95rem; line-height: 1.4; background: var(--card); }
+th { text-align: left; background: #efe8dc; padding: 8px 10px; }
+td { padding: 8px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+.schema { margin: 8px 0 18px; }
+.schema .scroll { overflow-x: auto; background: var(--card); border: 1px solid var(--line); border-radius: 12px; }
+.schema svg { display: block; width: 100%; min-width: 620px; height: auto; aspect-ratio: 760 / 600; }
+.schema figcaption { font-size: .85rem; color: var(--quiet); margin-top: 4px; }
+footer { margin-top: 44px; padding-top: 14px; border-top: 1px solid var(--line); font-size: .88rem; color: var(--quiet); }
+</style>
 </head>
-<body>
+<body id="top">
+<nav class="bar"><div><a href="#top">Torna su ↑</a><a href="en/" hreflang="en">English</a></div></nav>
 <main>
-  <h1>Benvenuti a La Magdeleine</h1>
-  <p class="sub">Guida della casa</p>
-  <p class="lang"><a href="#en">English below</a></p>
-
-  <section class="errata">
-    <h2>Errata corrige</h2>
-    <p class="meta">Correzioni rispetto al libretto stampato che trovate in casa (versione 1.0, novembre 2026). Valgono queste indicazioni.</p>
-    <ol>
-      <li><strong>Se salta la corrente, controllate prima di tutto il quadro elettrico</strong>, in soggiorno, subito accanto alla porta delle scale che scendono in taverna. Se l'interruttore generale è abbassato (è scattato il salvavita), rialzatelo. Solo se il quadro è a posto, controllate il contatore in rimessa.</li>
-      <li><strong>Per sbloccare la caldaia premete due volte l'icona di accensione (⏻)</strong> sul display touch, senza tenerla premuta: la prima pressione spegne la caldaia, la seconda la riaccende. Vale dopo un'interruzione di corrente e ogni volta che la caldaia è in blocco.</li>
-    </ol>
-  </section>
-
-  <p class="note">La versione completa della guida online è in preparazione. Nel frattempo trovate tutte le informazioni nel libretto stampato in casa.</p>
-
-  <hr id="en" style="border:none;border-top:1px solid #d9cbb5;margin:32px 0 24px">
-
-  <section class="errata" lang="en">
-    <h2>Corrections</h2>
-    <p class="meta">Corrections to the printed booklet you will find in the house (version 1.0, November 2026). Please follow these instructions.</p>
-    <ol>
-      <li><strong>If the power goes off, first check the fuse box</strong> in the living room, right next to the door to the stairs leading down to the tavern room. If the main switch is down (the safety switch has tripped), push it back up. Only if the fuse box is fine, check the electricity meter in the garage.</li>
-      <li><strong>To restart the boiler, press the power icon (⏻) twice</strong> on the touch display, without holding it: the first press switches the boiler off, the second switches it back on. This applies after a power cut and whenever the boiler is locked out.</li>
-    </ol>
-  </section>
-
-  <p class="note" lang="en">The full online guide is being prepared. In the meantime, you will find all the information in the printed booklet in the house.</p>
+<figure class="hero"><img src="img/casa.jpg" alt="La casa d’inverno, vista dalla strada" width="1000" height="1000"></figure>
+<h1>Benvenuti a La Magdeleine</h1>
+<p class="sub">Guida della casa</p>
+<section class="errata" aria-labelledby="errata"><h2 id="errata">Errata corrige</h2><p class="meta">Correzioni rispetto al libretto stampato che trovate in casa (versione 1.0, novembre 2026). Valgono queste indicazioni, già riportate nella guida qui sotto.</p><ol><li><strong>Se salta la corrente, controllate prima di tutto il quadro elettrico</strong>, in soggiorno, subito accanto alla porta delle scale che scendono in taverna. Se l'interruttore generale è abbassato (è scattato il salvavita), rialzatelo. Solo se il quadro è a posto, controllate il contatore in rimessa.</li><li><strong>Per sbloccare la caldaia premete due volte l'icona di accensione (⏻)</strong> sul display touch, senza tenerla premuta: la prima pressione spegne la caldaia, la seconda la riaccende. Vale dopo un'interruzione di corrente e ogni volta che la caldaia è in blocco.</li><li><strong>La stufetta della taverna non usa un sensore di presenza</strong>: si accende e si spegne da sola secondo una programmazione oraria, e nelle ore dei pasti resta spenta. Vi chiediamo comunque di lasciarla accesa dal suo interruttore, di non coprirla e di non spostarla.</li></ol></section>
+<details class="toc"><summary>Indice</summary><ol><li><a href="#benvenuti">Benvenuti</a></li><li><a href="#prima-di-tutto-sicurezza">Prima di tutto: sicurezza</a></li><li><a href="#regole-della-casa">Regole della casa</a></li><li><a href="#all-arrivo">All'arrivo</a></li><li><a href="#riscaldamento-acqua-calda-e-corrente">Riscaldamento, acqua calda e corrente</a></li><li><a href="#la-casa-in-breve">La casa in breve</a></li><li><a href="#stanza-per-stanza">Stanza per stanza</a></li><li><a href="#rifiuti-e-raccolta-differenziata">Rifiuti e raccolta differenziata</a></li><li><a href="#attrezzatura-e-giochi-a-disposizione">Attrezzatura e giochi a disposizione</a></li><li><a href="#dintorni-spesa-e-servizi">Dintorni: spesa e servizi</a></li><li><a href="#inverno-neve-sci-e-dintorni">Inverno: neve, sci e dintorni</a></li><li><a href="#emergenze-e-contatti">Emergenze e contatti</a></li><li><a href="#prima-di-partire">Prima di partire</a></li></ol></details>
+<h2 id="benvenuti">Benvenuti</h2>
+<p>Benvenuti nella nostra casa di montagna! Siamo felici di ospitarvi e speriamo che qui vi sentiate come a casa vostra.</p>
+<p>In queste pagine trovate alcune regole che vi chiediamo di rispettare, le istruzioni per far funzionare la casa e qualche consiglio su cosa fare nei dintorni. Le cose più importanti sono all'inizio: vi chiediamo di leggere almeno le prime due sezioni appena arrivati.</p>
+<p>Questa è la versione online della guida, comoda da consultare dal telefono. In casa trovate anche il libretto stampato.</p>
+<p>Per qualsiasi dubbio non esitate a scriverci o a chiamarci (i nostri numeri sono nel libretto stampato in casa, alla sezione Emergenze e contatti).</p>
+<h2 id="prima-di-tutto-sicurezza">Prima di tutto: sicurezza</h2>
+<p><strong>I bambini piccoli non dovrebbero mai entrare da soli in rimessa, nel locale caldaia o nell'intercapedine.</strong> In questi ambienti, al piano interrato, ci sono attrezzi e oggetti potenzialmente pericolosi: pale, picconi, valvole da cui può uscire acqua bollente.</p>
+<ul>
+<li><strong>Locale caldaia e intercapedine</strong> si chiudono a chiave. Troverete le chiavi nella toppa: lasciatele lì o riponetele dove preferite, fuori dalla portata dei bambini.</li>
+<li>
+<p><strong>La porta tra taverna e rimessa</strong> non si chiude a chiave, tenetelo a mente per la sicurezza dei vostri bambini.</p>
+</li>
+<li>
+<p><strong>Il camino della taverna</strong> non ha ancora il vetro di chiusura, quindi non lo riteniamo sicuro: vi chiediamo gentilmente di non accenderlo.</p>
+</li>
+<li><strong>La stufetta della taverna si accende e si spegne da sola</strong>, anche quando non ci state guardando. Per questo vi chiediamo di non spostarla e, soprattutto, di non coprirla e di non appoggiarci sopra nulla.</li>
+</ul>
+<p><strong>Antincendio.</strong> In casa trovate:</p>
+<ul>
+<li>due <strong>estintori</strong>: uno nell'armadio della camera matrimoniale, uno in taverna;</li>
+<li>
+<p>due <strong>coperte antincendio</strong>, accanto agli estintori;</p>
+</li>
+<li>
+<p>un <strong>rilevatore di fumo</strong> in rimessa e un <strong>rilevatore di monossido di carbonio</strong> in soggiorno.</p>
+</li>
+</ul>
+<p>In caso di emergenza chiamate il <strong>112</strong>. Solo dopo aver contattato il 112 valutate se chiamare anche Cherki, abita a La Magdeleine e ci aiuta in tutto (è anche un volontario dei vigili del fuoco): trovate il suo numero nel libretto stampato in casa, alla sezione “Emergenze e contatti”.</p>
+<h2 id="regole-della-casa">Regole della casa</h2>
+<p>Poche cose, che ci aiutano a mantenere la casa accogliente per tutti.</p>
+<ul>
+<li><strong>Il piano di lavoro della cucina è in legno ed è molto delicato.</strong> Vi chiediamo di non appoggiarvi mai pentole calde, né oggetti sporchi o unti: lascerebbero macchie permanenti. Usate i sottopentole e i taglieri a disposizione, e pulitelo solo con una spugnetta inumidita d'acqua, senza detergenti.</li>
+<li>
+<p><strong>Scarpe:</strong> se possibile, lasciatele all'ingresso, in modo da aiutarci a mantenere la casa pulita. Entrando dalla sala troverete un tappetino marrone pensato proprio per assorbire l’acqua, in caso di necessità potrete poi riporre le scarpe ad asciugare sotto al termosifone vicino al divano. Ci sono molte pantofole a disposizione, usatele tranquillamente. Sci e scarponi possono essere riposti invece entrando dalla rimessa, saranno così più comodi anche per caricare la macchina.</p>
+</li>
+<li>
+<p><strong>Fumo:</strong> vi chiediamo di non fumare in casa</p>
+</li>
+<li>
+<p><strong>Rifiuti:</strong> vi chiediamo di fare la raccolta differenziata (vedi la sezione dedicata).</p>
+</li>
+<li>
+<p><strong>Dispositivi collegati alla corrente:</strong> in casa trovate diversi apparecchi sempre alimentati: router, sensori di temperatura, piccole scatolette di cui forse non capirete la funzione. Vi chiediamo di non staccarli mai, nemmeno per un momento: servono al buon funzionamento della casa, e in particolare del riscaldamento.</p>
+</li>
+</ul>
+<h2 id="all-arrivo">All'arrivo</h2>
+<p>La nostra casa è la metà sinistra della villa. Si può entrare in casa dal portico, al piano terra, accessibile (se non c’è troppa neve) salendo le scalette che danno sul piazzale antistante, e attraversando il prato esterno; oppure dalla rimessa che affaccia sulla strada.</p>
+<p><strong>Dove lasciare l'auto.</strong> La rimessa non è utilizzabile per l'auto: ospita il tavolo da ping pong e la scorta di pellet, e comunque è stata pensata per auto più corte di quelle di oggi.</p>
+<p>Dove lasciarla quindi?</p>
+<ol>
+<li><strong>Sul piazzale</strong> tra la rimessa e la strada: la soluzione più comoda per avere la macchina vicina. Occhio a non ingombrare il marciapiede, però.</li>
+<li>
+<p><strong>Nel parcheggio sotterraneo comunale</strong>, gratuito, accanto all'Hotel Ristorante Tantanè, a tre minuti a piedi. Ha moltissime colonnine di ricarica per auto elettriche ed è raramente pieno, salvo nelle ore di punta dei weekend festivi.</p>
+</li>
+<li>
+<p><strong>Nei piazzali scoperti</strong> verso il bar Lo Sport.</p>
+</li>
+</ol>
+<p><strong>Neve:</strong> in rimessa c’è una pala per la neve, in rimessa dovreste trovare anche del sale: attenzione che sporca molto se portato in casa.</p>
+<h3>WiFi</h3>
+<p>Il segnale è ottimo in tutta la casa, grazie a tre router, uno per piano. La connessione è in fibra, quasi 1.000 Mb/s.</p>
+<ul>
+<li><strong>Rete:</strong> GSFA_LaMagdeleine</li>
+<li><strong>Password:</strong> la trovate nel libretto stampato in casa, alla sezione WiFi</li>
+</ul>
+<p>Nel libretto c’è anche un codice QR per connettervi senza digitare nulla.</p>
+<h2 id="riscaldamento-acqua-calda-e-corrente">Riscaldamento, acqua calda e corrente</h2>
+<h3>Riscaldamento</h3>
+<p><strong>Il riscaldamento è completamente automatico: di norma non dovete fare nulla.</strong> La casa è scaldata da una caldaia a pellet, nel locale caldaia in rimessa, che alimenta sia gli 8 termosifoni sia il boiler dell'acqua calda.</p>
+<p><strong>Il pellet.</strong> In rimessa c'è un silos da 430 kg che fa da scorta (quel grosso cubo di alluminio coperto da un telo bianco). Più volte al giorno la caldaia aspira da sola il pellet dal silos: se vi trovate nel piano interrato potreste sentire per qualche secondo un rumore improvviso e forte, simile a un grosso aspirapolvere. È del tutto normale.</p>
+<p>Se il silos dovesse restare vuoto (non dovrebbe succedere), la caldaia si blocca. In quel caso basta svuotare nel silos qualche sacco di pellet, che trovate in rimessa, e far ripartire la caldaia come dopo un'interruzione di corrente.</p>
+<p><strong>Come è regolato. </strong>Ogni stanza ha la sua temperatura, programmata ora per ora: un po' più fresco di notte, più caldo di giorno, con una spinta in più in bagno al mattino e alla sera.</p>
+<p><strong>Se volete un po' più caldo (o più fresco).</strong> Potete cambiare la temperatura manualmente, l'impostazione manuale dura per tre ore e poi torna il programma predefinito.</p>
+<ul>
+<li><strong>Termostato in soggiorno.</strong> In alto mostra la temperatura desiderata in soggiorno, in basso quella attuale. Ogni tocco su + o − la alza o abbassa di 0,5 °C, per 3 ore. Attenzione: regola solo il soggiorno, non il resto della casa.</li>
+<li><strong>Valvole su tutti i termosifoni.</strong> Il display mostra la temperatura attuale della stanza (cifre nere su fondo bianco). Ruotate la valvola <em>delicatamente</em> in senso orario per alzare la temperatura, antiorario per abbassarla: il display mostra la nuova temperatura desiderata (cifre bianche su fondo nero). Lasciata la presa, la valvola torna nella posizione iniziale. Anche questa modifica vale 3 ore, poi si torna alla programmazione.</li>
+</ul>
+<p><strong>Un'eccezione importante: vi chiediamo di non toccare mai la valvola del termosifone nel disimpegno al primo piano.</strong> È un po' difettosa e rischia di staccarsi. Se il disimpegno vi sembra freddo, scriveteci e la regoliamo noi.</p>
+<p>Se il programma delle temperature non fa per voi, scriveteci: possiamo cambiarlo noi a distanza, nessun problema.</p>
+<p>In tre stanze ci sono piccoli sensori di temperatura e umidità (uno è sul comodino della camera matrimoniale). Vi chiediamo di non spostarli.</p>
+<h3>Acqua</h3>
+<p><strong>L'acqua calda può metterci un po' ad arrivare.</strong> Se nessuno la usa da qualche ora, i tubi si raffreddano e ci vuole un po' prima che l'acqua calda arrivi al rubinetto. Non scoraggiatevi: lasciatela scorrere almeno due minuti prima di pensare che manchi.</p>
+<p><strong>Acqua del rubinetto.</strong> Noi la beviamo abitualmente. Per trasparenza: qualche volta, soprattutto a fine estate, il Comune ha emesso un'ordinanza temporanea che ne vietava il consumo per una contaminazione batterica oltre i limiti, segno che l'acquedotto è controllato con attenzione. Noi riceviamo sul telefono tutte le comunicazioni del Comune, quindi saremo noi ad avvisarvi in caso di ordinanze o altri aggiornamenti importanti. Le trovate comunque anche sul <a href="https://www.comune.la-magdeleine.ao.it">sito del Comune</a>.</p>
+<h3>La stufetta della taverna</h3>
+<p>La taverna è la stanza più fredda della casa e il suo termosifone da solo fatica a scaldarla. Per questo c'è una stufetta elettrica che si accende e si spegne da sola, secondo una programmazione oraria. Nelle ore dei pasti resta spenta, perché insieme al piano a induzione farebbe saltare il contatore. Vi chiediamo di lasciarla accesa dal suo interruttore, di non appoggiarci sopra nulla e di non spostarla.</p>
+<p>In casa, e anche all'esterno, non ci sono telecamere.</p>
+<h3>Corrente</h3>
+<p><strong>Il piano cottura a induzione assorbe molta potenza.</strong> Mentre cucinate, evitate di usare insieme altri elettrodomestici, in particolare lavastoviglie e asciugacapelli, e controllate che la stufetta elettrica della taverna sia spenta.</p>
+<p><strong>Se salta la corrente:</strong></p>
+<ol>
+<li><strong>Quadro elettrico.</strong> Controllate prima di tutto il quadro elettrico in soggiorno, subito accanto alla porta delle scale che scendono in taverna. Se l'interruttore generale è abbassato (è scattato il salvavita), rialzatelo.</li>
+<li>
+<p><strong>Contatore.</strong> Se il quadro è a posto, andate in rimessa e controllate il contatore, sulla parete più lunga vicino all'angolo con la taverna. Se ha staccato per consumo eccessivo, rialzate il relè.</p>
+</li>
+<li>
+<p><strong>Caldaia.</strong> Dopo ogni interruzione di corrente, qualunque ne sia il motivo, la caldaia va in blocco. Entrate nel locale caldaia e premete <strong>due volte</strong> l'icona di accensione (⏻) sul display touch: la prima pressione spegne la caldaia, la seconda la riaccende. Lo stesso vale ogni volta che la caldaia è in blocco, anche per altri motivi.</p>
+</li>
+</ol>
+<h2 id="la-casa-in-breve">La casa in breve</h2>
+<p>La casa si sviluppa su tre piani. Si entra dal portico al piano terra oppure dalla rimessa, al piano interrato, dal lato della strada.</p>
+<figure class="schema"><div class="scroll"><svg viewBox="0 50 760 600" width="760" height="600" role="img" aria-label="Schema dei tre piani della casa, non in scala" font-family="'Source Sans 3', sans-serif"><defs><marker id="ar-it" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#8a8378"/></marker></defs><text x="100" y="64" text-anchor="start" font-size="15" font-weight="700" fill="#2b2a27">Primo piano</text><rect x="100" y="74" width="600" height="130" rx="12" fill="none" stroke="#8a8378" stroke-dasharray="4 4"/><rect x="110" y="84" width="70" height="110" rx="6" fill="#efe8dc" stroke="#8a8378" stroke-width="1.25"/><text x="145" y="143" text-anchor="middle" font-size="13" font-weight="700" fill="#2b2a27">Balcone</text><rect x="190" y="84" width="200" height="72" rx="6" fill="none" stroke="#8a8378" stroke-width="1.25"/><text x="290" y="116" text-anchor="middle" font-size="15" font-weight="700" fill="#2b2a27">Camera</text><text x="290" y="135" text-anchor="middle" font-size="13" fill="#6b655c">matrimoniale</text><path d="M190 162H400V84H510V194H190Z" fill="#efe8dc" stroke="#8a8378" stroke-width="1.25"/><text x="455" y="128" text-anchor="middle" font-size="15" font-weight="700" fill="#2b2a27">Disimpegno</text><text x="290" y="182" text-anchor="middle" font-size="13" fill="#6b655c">scala</text><rect x="520" y="84" width="170" height="62" rx="6" fill="none" stroke="#8a8378" stroke-width="1.25"/><text x="605" y="119" text-anchor="middle" font-size="15" font-weight="700" fill="#2b2a27">Cameretta</text><rect x="520" y="152" width="170" height="42" rx="6" fill="none" stroke="#8a8378" stroke-width="1.25"/><text x="605" y="177" text-anchor="middle" font-size="15" font-weight="700" fill="#2b2a27">Bagno</text><rect x="180" y="108" width="10" height="24" rx="2" fill="#e0a23a" stroke="#e0a23a" stroke-width="1.25"/><rect x="390" y="108" width="10" height="24" rx="2" fill="#e0a23a" stroke="#e0a23a" stroke-width="1.25"/><rect x="510" y="103" width="10" height="24" rx="2" fill="#e0a23a" stroke="#e0a23a" stroke-width="1.25"/><rect x="510" y="161" width="10" height="24" rx="2" fill="#e0a23a" stroke="#e0a23a" stroke-width="1.25"/><text x="100" y="234" text-anchor="start" font-size="15" font-weight="700" fill="#2b2a27">Piano terra</text><rect x="100" y="244" width="600" height="150" rx="12" fill="none" stroke="#8a8378" stroke-dasharray="4 4"/><rect x="190" y="254" width="500" height="28" rx="6" fill="#efe8dc" stroke="#8a8378" stroke-width="1.25"/><text x="440" y="273" text-anchor="middle" font-size="13" fill="#6b655c">Camminamento e giardino</text><rect x="110" y="254" width="70" height="130" rx="6" fill="#efe8dc" stroke="#8a8378" stroke-width="1.25"/><text x="145" y="358" text-anchor="middle" font-size="13" font-weight="700" fill="#2b2a27">Portico</text><rect x="190" y="290" width="500" height="94" rx="6" fill="none" stroke="#8a8378" stroke-width="1.25"/><text x="275" y="324" text-anchor="middle" font-size="15" font-weight="700" fill="#2b2a27">Soggiorno</text><text x="625" y="369" text-anchor="middle" font-size="15" font-weight="700" fill="#2b2a27">Cucina</text><rect x="198" y="352" width="214" height="26" rx="6" fill="#efe8dc" stroke="#8a8378" stroke-width="1.25"/><text x="305" y="370" text-anchor="middle" font-size="13" fill="#6b655c">Scala verso il primo piano</text><rect x="432" y="334" width="48" height="44" rx="6" fill="#efe8dc" stroke="#8a8378" stroke-width="1.25"/><text x="456" y="361" text-anchor="middle" font-size="13" fill="#6b655c">giù</text><rect x="180" y="306" width="10" height="26" rx="2" fill="#e0a23a" stroke="#e0a23a" stroke-width="1.25"/><line x1="76" y1="319" x2="108" y2="319" stroke="#8a8378" stroke-width="1.5" marker-end="url(#ar-it)"/><text x="100" y="424" text-anchor="start" font-size="15" font-weight="700" fill="#2b2a27">Piano interrato</text><rect x="100" y="434" width="600" height="180" rx="12" fill="none" stroke="#8a8378" stroke-dasharray="4 4"/><rect x="110" y="508" width="80" height="96" rx="6" fill="#efe8dc" stroke="#8a8378" stroke-width="1.25" stroke-dasharray="3 3"/><text x="150" y="538" text-anchor="middle" font-size="14" font-weight="700" fill="#2b2a27">Corte</text><text x="150" y="590" text-anchor="middle" font-size="12" fill="#6b655c">lato strada</text><rect x="200" y="444" width="90" height="36" rx="6" fill="#c4553b" fill-opacity="0.14" stroke="#c4553b" stroke-width="1.25"/><text x="245" y="467" text-anchor="middle" font-size="14" font-weight="700" fill="#2b2a27">Caldaia</text><rect x="300" y="444" width="390" height="30" rx="6" fill="#c4553b" fill-opacity="0.14" stroke="#c4553b" stroke-width="1.25"/><text x="520" y="464" text-anchor="middle" font-size="13" fill="#2b2a27">Intercapedine</text><rect x="200" y="488" width="245" height="116" rx="6" fill="#c4553b" fill-opacity="0.14" stroke="#c4553b" stroke-width="1.25"/><text x="322" y="548" text-anchor="middle" font-size="15" font-weight="700" fill="#2b2a27">Rimessa</text><text x="322" y="567" text-anchor="middle" font-size="13" fill="#6b655c">ping pong, pellet, bob</text><rect x="460" y="482" width="230" height="122" rx="6" fill="none" stroke="#8a8378" stroke-width="1.25"/><text x="600" y="538" text-anchor="middle" font-size="15" font-weight="700" fill="#2b2a27">Taverna</text><text x="600" y="557" text-anchor="middle" font-size="13" fill="#6b655c">camino</text><rect x="468" y="556" width="48" height="40" rx="6" fill="#efe8dc" stroke="#8a8378" stroke-width="1.25"/><text x="492" y="581" text-anchor="middle" font-size="13" fill="#6b655c">su</text><rect x="233" y="480" width="24" height="8" rx="2" fill="#e0a23a" stroke="#e0a23a" stroke-width="1.25"/><rect x="390" y="474" width="24" height="14" rx="2" fill="#e0a23a" stroke="#e0a23a" stroke-width="1.25"/><rect x="445" y="530" width="15" height="28" rx="2" fill="#e0a23a" stroke="#e0a23a" stroke-width="1.25"/><rect x="190" y="542" width="10" height="28" rx="2" fill="#e0a23a" stroke="#e0a23a" stroke-width="1.25"/><line x1="76" y1="556" x2="108" y2="556" stroke="#8a8378" stroke-width="1.5" marker-end="url(#ar-it)"/><rect x="100" y="630" width="14" height="14" rx="6" fill="#c4553b" fill-opacity="0.14" stroke="#c4553b" stroke-width="1.25"/><text x="122" y="642" text-anchor="start" font-size="13" fill="#2b2a27">Bambini piccoli mai da soli</text><rect x="350" y="630" width="14" height="14" rx="2" fill="#e0a23a" stroke="#e0a23a" stroke-width="1.25"/><text x="372" y="642" text-anchor="start" font-size="13" fill="#2b2a27">Porte</text><text x="460" y="642" text-anchor="start" font-size="13" fill="#2b2a27">→ ingresso da fuori</text></svg></div><figcaption>Schema non in scala · sul telefono scorrete di lato per vederlo tutto.</figcaption></figure>
+<h2 id="stanza-per-stanza">Stanza per stanza</h2>
+<h3>Piano terra</h3>
+<h4>Soggiorno</h4>
+<ul>
+<li><strong>Divano letto:</strong> si apre togliendo i cuscini della parte senza chaise longue.</li>
+<li>
+<p><strong>Brochure:</strong> sul ripiano del mobile nel sottoscala c'è un grande piatto pieno di brochure di attività nei dintorni, soprattutto estive. Se ne trovate di nuove, aggiungetele: la collezione cresce anche grazie a voi</p>
+</li>
+<li>
+<p><strong>Armadio basso nel sottoscala:</strong> contiene l’essenziale per la pulizia come aspirapolvere, ferro da stiro, stracci, bacinelle e detergenti. Altri detergenti e stracci si trovano nel primo cassetto sotto al lavandino.</p>
+</li>
+</ul>
+<h4>Cucina</h4>
+<ul>
+<li><strong>Piano di lavoro in legno:</strong> niente pentole calde, oggetti sporchi o unti; sottopentole e taglieri sono a disposizione. Pulitelo solo con una spugnetta umida, senza detergenti.</li>
+<li>
+<p><strong>Cappa:</strong> l'induzione produce molto vapore, quindi vi chiediamo di accendere la cappa quando cucinate. I comandi sono nascosti: aprite la parte frontale della cappa, sulla destra trovate quattro tasti (luce, accensione e spegnimento dell'aspirazione, due per regolare la potenza).</p>
+</li>
+<li>
+<p><strong>Luci sotto i pensili:</strong> si accendono e si spengono con il telecomando senza fili fissato sulla parete a destra.</p>
+</li>
+<li>
+<p><strong>Macchina del caffè Nespresso:</strong> ogni tanto perde un po' d'acqua, per questo è appoggiata su un vassoio. Lasciatela lì sopra, protegge il legno.</p>
+</li>
+<li>
+<p><strong>Dispensa: </strong>se vi può essere utile, ad esempio se arrivate tardi e non riuscite a passare subito in negozio, utilizzate pure alimenti base della dispensa.</p>
+</li>
+<li><strong>Scopa:</strong> è dietro la tenda della finestra vicino alla cucina.</li>
+</ul>
+<h3>Primo piano</h3>
+<h4>Camera matrimoniale</h4>
+<ul>
+<li>Trovate il letto pronto con un copriletto imbottito. Nei cassetti sotto il letto ci sono piumoni di pesi diversi da aggiungere a piacere.</li>
+<li>
+<p>Armadio a muro: a sinistra ci sono alcuni ripiani liberi per le vostre cose, a destra appendiabiti.</p>
+</li>
+<li>
+<p>Per avere più buio al mattino tirate la tenda verde sulla porta finestra. Sulla porta verso il disimpegno c'è anche una tendina avvolgibile che copre il vetro.</p>
+</li>
+<li>
+<p>In un angolo c'è un tavolino comodo per lavorare. Sopra trovate uno dei router WiFi, con un cavo di rete se preferite una connessione cablata. La fibra arriva a quasi 1.000 Mb/s, sia in download sia in upload.</p>
+</li>
+<li>
+<p>Accanto a ogni comodino ci sono caricatori già collegati, con prese USB-A e USB-C.</p>
+</li>
+</ul>
+<h4>Cameretta</h4>
+<ul>
+<li>Trovate i due letti pronti con i piumini; sotto i letti ne trovate altri.</li>
+<li>
+<p>Per oscurare la stanza c'è una tendina rossa nell'armadio a muro, da mettere la sera e togliere al mattino.</p>
+</li>
+<li>
+<p>Nell'armadio ci sono ripiani liberi. Sul ripiano più alto, in un sacco viola, c'è un albero di Natale da montare con palline e decorazioni: se siete qui durante le feste, è a vostra disposizione!</p>
+</li>
+<li>La zanzariera sul soffitto è solo una precauzione: l'abbiamo messa un anno fa dopo aver visto un paio di vespe, ma da allora abbiamo chiuso i buchi e non ne sono più comparse.</li>
+</ul>
+<h4>Bagno</h4>
+<p>Il bagno si trova al primo piano, troverete gli asciugamani appoggiati sui ripiani dei mobili delle camere da letto.</p>
+<h3>Piano interrato</h3>
+<h4>Taverna</h4>
+<ul>
+<li>È la stanza più fredda della casa: per scaldarla c'è una stufetta che si accende da sola (vedi Riscaldamento).</li>
+<li>
+<p>Lungo i muri e nell'armadio trovate i giochi per bambini (vedi Attrezzatura e giochi).</p>
+</li>
+<li>
+<p>Il camino per ora non va usato (vedi Sicurezza).</p>
+</li>
+<li>
+<p><strong>TV e Apple TV:</strong> la TV è collegata a una Apple TV, con cui potete guardare Netflix e gli altri servizi di streaming accedendo con i vostri account. Vi chiediamo di uscire dai vostri account prima di partire.</p>
+</li>
+<li>
+<p><strong>Impianto audio Bose:</strong> l'audio della TV esce dalle casse Bose; il volume si regola con il telecomando Bose. Per ascoltare musica dal vostro telefono, potete usare AirPlay verso l'Apple TV, con la TV accesa (il codice compare sullo schermo).</p>
+</li>
+</ul>
+<h4>Rimessa</h4>
+<ul>
+<li>La lavatrice è in rimessa con i detersivi sopra. Trovate anche uno stendibiancheria pieghevole e una grande bacinella bianca per il bucato.</li>
+<li>Il ferro da stiro è nell'armadio del sottoscala in soggiorno.</li>
+</ul>
+<h2 id="rifiuti-e-raccolta-differenziata">Rifiuti e raccolta differenziata</h2>
+<p>Sotto il lavello della cucina trovate cinque bidoni: <strong>rifiuti residui, organico, vetro, carta, plastica e metalli</strong>. Il <strong>cartone</strong> va tenuto a parte. Nello stesso mobile, insieme alle spugne, ci sono i sacchetti per la differenziata, compresi quelli compostabili per l'organico.</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Bidone</th>
+<th>Sì</th>
+<th>No</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Organico</td>
+<td>Avanzi di cibo, fondi di caffè, gusci, tovaglioli sporchi</td>
+<td>Solo in sacchetti compostabili o di carta</td>
+</tr>
+<tr>
+<td>Plastica e metalli</td>
+<td>Imballaggi di plastica, lattine, scatolette, tappi</td>
+<td>Tetra Pak, gomma, pile</td>
+</tr>
+<tr>
+<td>Vetro</td>
+<td>Bottiglie e vasetti, senza residui</td>
+<td>Ceramica, specchi, lampadine, Pyrex</td>
+</tr>
+<tr>
+<td>Carta</td>
+<td>Carta e giornali, piegati</td>
+<td>Carta da forno, scontrini, carta plastificata</td>
+</tr>
+<tr>
+<td>Residuo</td>
+<td>Tutto ciò che non si ricicla</td>
+<td>—</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Dove portarli.</strong> Il centro di raccolta è a pochi minuti a piedi, tra l'Hotel Tantanè e il parcheggio coperto: un cancelletto in ferro dà accesso a un piccolo locale con i cassonetti. I cassonetti si aprono avvicinando al lettore una <strong>tessera magnetica</strong>, che trovate nel cassetto più a destra del mobile nel sottoscala. Vi chiediamo di rimetterla lì dopo l'uso.</p>
+<ul>
+<li>Vetro, carta, cartone e plastica vanno versati <strong>sfusi</strong>, senza sacchetto.</li>
+<li>Per i rifiuti residui usate <strong>sacchetti piccoli o medi</strong>: l'apertura del cassonetto è stretta e i sacchi troppo pieni non entrano.</li>
+</ul>
+<p>Per ogni dubbio c'è la <a href="https://www.quendoz.it/wp-content/uploads/2025/01/opuscolo_subd.pdf">guida alla raccolta differenziata di Quendoz</a>, la ditta che gestisce la raccolta.</p>
+<h2 id="attrezzatura-e-giochi-a-disposizione">Attrezzatura e giochi a disposizione</h2>
+<p>Usateli liberamente!</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Cosa</th>
+<th>Dove</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Caschi da sci (vanno bene anche per lo snow park)</td>
+<td>Taverna</td>
+</tr>
+<tr>
+<td>Un paio di ciaspole</td>
+<td>Taverna</td>
+</tr>
+<tr>
+<td>Bob per slittare</td>
+<td>Rimessa</td>
+</tr>
+<tr>
+<td>Tavolo da ping pong</td>
+<td>Rimessa</td>
+</tr>
+<tr>
+<td>Racchette e palline da ping pong</td>
+<td>Armadio di plastica in rimessa, a destra della porta del locale caldaia</td>
+</tr>
+<tr>
+<td>Albero di Natale con decorazioni</td>
+<td>Cameretta, ripiano più alto dell'armadio</td>
+</tr>
+<tr>
+<td>Brochure di attività nei dintorni</td>
+<td>Soggiorno, piatto sul mobile del sottoscala</td>
+</tr>
+<tr>
+<td>Giochi da tavola</td>
+<td>Soggiorno, sotto la scala</td>
+</tr>
+<tr>
+<td>Speaker Bluetooth portatile JBL</td>
+<td>Soggiorno, sul ripiano dell'armadietto sotto la scala (è piccolo e grigio)</td>
+</tr>
+<tr>
+<td>Cassetta per la lettiera del gatto</td>
+<td>Locale caldaia, in rimessa: poi sistematela dove preferite (noi la teniamo in soggiorno, vicino all'ingresso)</td>
+</tr>
+<tr>
+<td>Fontanella d'acqua per gatti</td>
+<td>Soggiorno, nell'armadio vicino al tavolo da pranzo</td>
+</tr>
+</tbody>
+</table></div>
+<p>In taverna, lungo i muri e nell’armadio, ci sono molti giochi per bambini; i nostri figli li mettono volentieri a disposizione dei piccoli ospiti durante la loro permanenza a casa nostra, con la richiesta di utilizzarli e riporli con cura.</p>
+<h2 id="dintorni-spesa-e-servizi">Dintorni: spesa e servizi</h2>
+<p>Orari e giorni di chiusura cambiano con la stagione: fanno fede i cartelli affissi all'esterno dei negozi.</p>
+<h3>In paese, a piedi</h3>
+<ul>
+<li><strong>Alimentari Lo Bazar De Maren</strong> — scendendo accanto alla chiesa, a un paio di minuti. Piccolo ma ben fornito: alimentari, oggetti per la casa e un buon assortimento di formaggi tipici e salumi. Il pane fresco è ottimo, in diverse varietà (anche con frutta secca o fichi). In alta stagione conviene prenotarlo il giorno prima, di persona al negozio.</li>
+<li>
+<p><strong>Bar Ristorante Tantanè</strong> — accanto al Bazar: bar, giornali, ristorante a pranzo e a cena.</p>
+</li>
+<li>
+<p><strong>Comune e biblioteca</strong> — salendo verso l'area sportiva, a pochi passi da casa.</p>
+</li>
+<li><strong>Bar Lo Sport</strong> — accanto allo snow park; in alta stagione anche self-service con piatti tipici di montagna e panini.</li>
+</ul>
+<h3>Antey (10–15 minuti in auto)</h3>
+<ul>
+<li>All'incrocio per salire: un <strong>supermercato</strong> piccolo ma ben fornito, <strong>ferramenta</strong>, negozio di <strong>prodotti tipici</strong> con le torte del posto, macelleria.</li>
+<li>Proseguendo lungo la valle: <strong>farmacia</strong>, negozio del miele, <strong>gelateria</strong> e un <strong>supermercato</strong> più grande.</li>
+</ul>
+<h3>Torgnon</h3>
+<ul>
+<li><strong>Supermercato A&amp;O</strong> (frazione Chatrian): il più fornito della zona secondo la nostra esperienza, con ottima frutta e verdura. Comodo se andate a Torgnon a sciare o a passeggiare.</li>
+</ul>
+<h3>Muoversi senza auto</h3>
+<p>Di solito è attivo un servizio di navetta a chiamata, il <strong>taxi-bus</strong>, che per pochi euro (1–3 €) porta ad Antey, Chamois e Châtillon. Altri servizi simili collegano Torgnon ad Antey. Orari e prenotazioni cambiano di stagione in stagione: li trovate sul <a href="https://www.comune.la-magdeleine.ao.it">sito del Comune</a>, utile anche per eventi e notizie sul paese.</p>
+<h2 id="inverno-neve-sci-e-dintorni">Inverno: neve, sci e dintorni</h2>
+<h3>Snow park di La Magdeleine</h3>
+<p>A pochi minuti a piedi da casa, salendo verso l'area sportiva. Non ci sono piste da sci ma piste per scivolare con ciambelle e altri attrezzi, forniti sul posto, e un tapis roulant per risalire. Il casco è obbligatorio: potete usare quelli della taverna o noleggiarlo lì. Nei giorni festivi può essere affollato nelle ore centrali.</p>
+<h3>Sciare nel comprensorio del Cervino</h3>
+<p>Il comprensorio comprende Torgnon, Chamois, Valtournenche, Breuil-Cervinia e Zermatt. Gli skipass si comprano online su <a href="https://www.cervinia.it">cervinia.it</a>, scegliendo gli impianti, e si ritirano in biglietteria o alle colonnine self-service (ce n'è una anche a Torgnon).</p>
+<p><strong>Torgnon e Chamois</strong> sono le stazioni più tranquille e adatte alle famiglie.</p>
+<ul>
+<li><strong>Torgnon</strong> — in auto passando da Antey. Dal paese una telecabina sale in pochi minuti a Chantorné (1.868 m): circa 25 km di piste, in gran parte ampie e facili, con qualche nera per chi cerca più impegno. A Chantorné c'è anche il Winter Park, una grande area giochi per famiglie: campo scuola, tapis roulant, piste per bob e ciambelloni, e una baby area con gonfiabili, tappeti elastici, giostra e altalene, adatta dai 12 mesi con un adulto. Ci sono poi sentieri facili, percorsi per ciaspole e piste di fondo.</li>
+<li><strong>Valtournenche, Breuil-Cervinia e Zermatt</strong> — per sciatori di ogni livello, anche esperti. Le tre località sono collegate sci ai piedi: circa 53 km di piste a Valtournenche, che diventano circa 200 con Cervinia e Zermatt, con vista sul Cervino da entrambi i versanti. L'accesso più vicino è Valtournenche; la quota alta garantisce neve più a lungo.<ul>
+<li>Fondo: pianoro di Champlève, tre anelli per oltre 7 km.</li>
+<li>Per i bambini sotto gli 8 anni: piccolo snowpark all'arrivo della telecabina Valtournenche–Salette (circa 2.200 m), con tapis roulant, gonfiabili e pista per bob; costo contenuto, segue gli orari della telecabina.</li>
+</ul>
+</li>
+</ul>
+<h2 id="emergenze-e-contatti">Emergenze e contatti</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Chi</th>
+<th>Quando</th>
+<th>Contatto</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Numero unico di emergenza</td>
+<td>Emergenze sanitarie, incendi, soccorso</td>
+<td>112</td>
+</tr>
+<tr>
+<td>Sergio</td>
+<td>Qualsiasi dubbio o problema in casa</td>
+<td>nel libretto stampato</td>
+</tr>
+<tr>
+<td>Giulia</td>
+<td>Qualsiasi dubbio o problema in casa</td>
+<td>nel libretto stampato</td>
+</tr>
+<tr>
+<td>Cherki (si legge "sciàrchi")</td>
+<td>Reali urgenze che richiedono qualcuno sul posto</td>
+<td>nel libretto stampato</td>
+</tr>
+<tr>
+<td>Comune di La Magdeleine</td>
+<td>Informazioni locali</td>
+<td>0166 548274</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="prima-di-partire">Prima di partire</h2>
+<p>Vi chiediamo di lasciare la casa il più possibile come l'avete trovata, con particolare attenzione a non lasciare nulla di deperibile.</p>
+<p>Grazie per esservi presi cura della nostra casa!</p>
+<p>Un caro saluto e buona vacanza da Giulia, Sergio e famiglia!</p>
+<footer>Ultimo aggiornamento: 30 novembre 2026. Il libretto stampato in casa è la versione 1.0: le differenze importanti sono nell’errata corrige in cima alla pagina.</footer>
 </main>
 </body>
 </html>
